@@ -1,8 +1,6 @@
 # Attention mechanism
 
-A short introduction to attention in deep neural networks is provided.
-The important components of the classical transformer architecture are discussed.
-Following this, a vision transformer (ViT) is implemented and briefly tested.
+A short introduction to attention in deep neural networks is provided. The important components of the classical transformer architecture are discussed. Following this, a vision transformer (ViT) is implemented and briefly tested.
 
 <img src="assets/attention.svg" alt="The scaled dot-product (cross) attention mechanism is visualized" title="Scaled dot-product (cross) attention" height="250">
 
